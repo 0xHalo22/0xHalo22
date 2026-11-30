@@ -3,14 +3,14 @@
 <!-- NOW:START -->
 
 ```
-   · 10:08 PM                           🌖  waning gibbous                ䷭  46 Shēng — Pushing Upward
-   somewhere along the coast            72% illuminated                   ☷ earth over ☴ wind
-                                        last quarter in 2 days            "ascend without strain;
-      \   /     Clear                   next new moon: Dec 9               the way is open"
-       .-.      +53(50) °F
-    ― (   ) ―   ↓ 6 mph
-       `-’      6 mi
-      /   \     0.0 in
+   · 1:36 PM                                🌖  waning gibbous                   ䷮  47 Kùn — Oppression
+   somewhere along the coast                66% illuminated                      ☱ lake over ☵ water
+                                            last quarter tomorrow                "exhaustion is real; do
+                Cloudy                      next new moon: Dec 9                  less, not more"
+       .--.     +60(57) °F
+    .-(    ).   ↓ 3 mph
+   (___.__)__)  6 mi
+                0.0 in
 ```
 
 <!-- NOW:END -->
