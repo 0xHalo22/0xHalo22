@@ -3,14 +3,14 @@
 <!-- NOW:START -->
 
 ```
-   · 1:36 PM                                🌖  waning gibbous                   ䷮  47 Kùn — Oppression
-   somewhere along the coast                66% illuminated                      ☱ lake over ☵ water
-                                            last quarter tomorrow                "exhaustion is real; do
-                Cloudy                      next new moon: Dec 9                  less, not more"
-       .--.     +60(57) °F
-    .-(    ).   ↓ 3 mph
-   (___.__)__)  6 mi
-                0.0 in
+   · 5:45 AM                                 🌖  waning gibbous                   ䷯  48 Jǐng — The Well
+   somewhere along the coast                 59% illuminated                      ☵ water over ☴ wind
+                                             last quarter today                   "the source is steady;
+      \   /     Clear                        next new moon: Dec 9                  tend the means of
+       .-.      +50(48) °F                                                         access"
+    ― (   ) ―   ↙ 3 mph
+       `-’      6 mi
+      /   \     0.0 in
 ```
 
 <!-- NOW:END -->
