@@ -3,14 +3,14 @@
 <!-- NOW:START -->
 
 ```
-   · 5:45 AM                                 🌖  waning gibbous                   ䷯  48 Jǐng — The Well
-   somewhere along the coast                 59% illuminated                      ☵ water over ☴ wind
-                                             last quarter today                   "the source is steady;
-      \   /     Clear                        next new moon: Dec 9                  tend the means of
-       .-.      +50(48) °F                                                         access"
-    ― (   ) ―   ↙ 3 mph
-       `-’      6 mi
-      /   \     0.0 in
+   · 6:52 AM                                🌘  waning crescent                ䷰  49 Gé — Revolution
+   somewhere along the coast                48% illuminated                    ☱ lake over ☲ fire
+                                            new moon in 7 days                 "what was must change;
+     \  /       Partly Cloudy               next new moon: Dec 9                the timing now is right"
+   _ /"".-.     +50(48) °F
+     \_(   ).   ↙ 4 mph
+     /(___(__)  6 mi
+                0.0 in
 ```
 
 <!-- NOW:END -->
