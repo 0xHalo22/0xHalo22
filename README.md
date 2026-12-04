@@ -3,13 +3,13 @@
 <!-- NOW:START -->
 
 ```
-   · 11:32 AM                              🌘  waning crescent               ䷱  50 Dǐng — The Cauldron
-   somewhere along the coast               35% illuminated                   ☲ fire over ☴ wind
-                                           new moon in 6 days                "transformation cooks
-     \  /       Partly Cloudy              next new moon: Dec 9               slowly; do not rush the
-   _ /"".-.     +48(46) °F                                                    heat"
-     \_(   ).   ↙ 6 mph
-     /(___(__)  6 mi
+   · 8:43 AM                               🌘  waning crescent                ䷲  51 Zhèn — The Arousing
+   somewhere along the coast               26% illuminated                    ☳ thunder over ☳ thunder
+                                           new moon in 5 days                 "the shock arrives; meet
+                Overcast                   next new moon: Dec 9                it without flinching"
+       .--.     +48(44) °F
+    .-(    ).   ↙ 6 mph
+   (___.__)__)  6 mi
                 0.0 in
 ```
 
