@@ -3,12 +3,12 @@
 <!-- NOW:START -->
 
 ```
-   · 10:17 PM                             🌘  waning crescent               ䷳  52 Gèn — Keeping Still
-   somewhere along the coast              13% illuminated                   ☶ mountain over ☶ mountain
-                                          new moon in 4 days                "stop where you are; this
-      \   /     Clear                     next new moon: Dec 9               is the right place"
-       .-.      +51(50) °F
-    ― (   ) ―   ↓ 4 mph
+   · 11:51 AM                            🌘  waning crescent              ䷴  53 Jiàn — Gradual Progress
+   somewhere along the coast             10% illuminated                  ☴ wind over ☶ mountain
+                                         new moon in 3 days               "step by step, like a
+      \   /     Sunny                    next new moon: Dec 9              tree growing on the
+       .-.      +51(48) °F                                                 mountain"
+    ― (   ) ―   ↙ 5 mph
        `-’      6 mi
       /   \     0.0 in
 ```
