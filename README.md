@@ -3,12 +3,12 @@
 <!-- NOW:START -->
 
 ```
-   · 11:51 AM                            🌘  waning crescent              ䷴  53 Jiàn — Gradual Progress
-   somewhere along the coast             10% illuminated                  ☴ wind over ☶ mountain
+   · 10:21 PM                            🌘  waning crescent              ䷴  53 Jiàn — Gradual Progress
+   somewhere along the coast             7% illuminated                   ☴ wind over ☶ mountain
                                          new moon in 3 days               "step by step, like a
-      \   /     Sunny                    next new moon: Dec 9              tree growing on the
-       .-.      +51(48) °F                                                 mountain"
-    ― (   ) ―   ↙ 5 mph
+      \   /     Clear                    next new moon: Dec 9              tree growing on the
+       .-.      +53(48) °F                                                 mountain"
+    ― (   ) ―   ↙ 7 mph
        `-’      6 mi
       /   \     0.0 in
 ```
