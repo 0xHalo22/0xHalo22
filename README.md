@@ -3,12 +3,12 @@
 <!-- NOW:START -->
 
 ```
-   · 1:20 PM                          🌘  waning crescent           ䷵  54 Guī Mèi — The Marrying Maiden
-   somewhere along the coast          4% illuminated                ☳ thunder over ☱ lake
-                                      new moon in 2 days            "you are not the center
-      \   /     Sunny                 next new moon: Dec 9           of this; act with care"
-       .-.      +55(48) °F
-    ― (   ) ―   ↙ 10 mph
+   · 4:21 AM                               🌘  waning crescent                ䷶  55 Fēng — Abundance
+   somewhere along the coast               2% illuminated                     ☳ thunder over ☲ fire
+                                           new moon tomorrow                  "the noon sun; enjoy this
+      \   /     Clear                      next new moon: Dec 9                — it will move"
+       .-.      +50(46) °F
+    ― (   ) ―   ↙ 6 mph
        `-’      6 mi
       /   \     0.0 in
 ```
