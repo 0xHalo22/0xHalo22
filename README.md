@@ -3,11 +3,11 @@
 <!-- NOW:START -->
 
 ```
-   · 4:39 PM                              🌑  near new moon                    ䷷  56 Lǚ — The Wanderer
-   somewhere along the coast              0% illuminated                       ☲ fire over ☶ mountain
-                                          first quarter in 7 days              "you are a guest here;
-      \   /     Sunny                     next full moon: Dec 24                travel light, leave
-       .-.      +59(53) °F                                                      clean"
+   · 9:33 AM                               🌒  waxing crescent                   ䷸  57 Xùn — The Gentle
+   somewhere along the coast               1% illuminated                        ☴ wind over ☴ wind
+                                           first quarter in 6 days               "small consistent
+      \   /     Clear                      next full moon: Dec 24                 influence beats sudden
+       .-.      +44(42) °F                                                        force"
     ― (   ) ―   ↓ 4 mph
        `-’      6 mi
       /   \     0.0 in
