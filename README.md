@@ -3,14 +3,14 @@
 <!-- NOW:START -->
 
 ```
-   · 7:36 AM                               🌒  waxing crescent                   ䷹  58 Duì — The Joyous
-   somewhere along the coast               4% illuminated                        ☱ lake over ☱ lake
-                                           first quarter in 6 days               "share what brings you
-      \   /     Clear                      next full moon: Dec 24                 joy; it multiplies"
-       .-.      +46(42) °F
-    ― (   ) ―   ↘ 4 mph
-       `-’      6 mi
-      /   \     0.0 in
+   · 2:26 AM                              🌒  waxing crescent                  ䷺  59 Huàn — Dispersion
+   somewhere along the coast              8% illuminated                       ☴ wind over ☵ water
+                                          first quarter in 5 days              "what was rigid
+      .-.       Smoky haze                next full moon: Dec 24                dissolves; this is
+       __)      +46(44) °F                                                      mercy"
+      (         ↙ 2 mph
+       `-’      5 mi
+        •       0.0 in
 ```
 
 <!-- NOW:END -->
