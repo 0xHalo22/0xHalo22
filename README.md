@@ -3,12 +3,12 @@
 <!-- NOW:START -->
 
 ```
-   · 6:07 PM                              🌒  waxing crescent                  ䷺  59 Huàn — Dispersion
-   somewhere along the coast              12% illuminated                      ☴ wind over ☵ water
-                                          first quarter in 4 days              "what was rigid
-      \   /     Sunny                     next full moon: Dec 24                dissolves; this is
-       .-.      +57(55) °F                                                      mercy"
-    ― (   ) ―   ↙ 2 mph
+   · 9:05 AM                               🌒  waxing crescent                   ䷻  60 Jié — Limitation
+   somewhere along the coast               17% illuminated                       ☵ water over ☱ lake
+                                           first quarter in 3 days               "freedom requires a
+      \   /     Clear                      next full moon: Dec 24                 frame; choose yours"
+       .-.      +46(44) °F
+    ― (   ) ―   ↙ 4 mph
        `-’      6 mi
       /   \     0.0 in
 ```
