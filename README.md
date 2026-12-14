@@ -3,14 +3,14 @@
 <!-- NOW:START -->
 
 ```
-   · 12:52 AM                           🌒  waxing crescent                ䷼  61 Zhōng Fú — Inner Truth
-   somewhere along the coast            22% illuminated                    ☴ wind over ☱ lake
-                                        first quarter in 3 days            "what you mean is felt;
-      .-.       Smoky haze              next full moon: Dec 24              speak from the center"
-       __)      +50(46) °F
-      (         ↙ 2 mph
-       `-’      5 mi
-        •       0.0 in
+   · 7:09 PM                            🌒  waxing crescent                ䷼  61 Zhōng Fú — Inner Truth
+   somewhere along the coast            29% illuminated                    ☴ wind over ☱ lake
+                                        first quarter in 2 days            "what you mean is felt;
+      \   /     Clear                   next full moon: Dec 24              speak from the center"
+       .-.      +53(51) °F
+    ― (   ) ―   ↓ 3 mph
+       `-’      6 mi
+      /   \     0.0 in
 ```
 
 <!-- NOW:END -->
