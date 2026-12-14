@@ -3,14 +3,14 @@
 <!-- NOW:START -->
 
 ```
-   · 9:05 AM                               🌒  waxing crescent                   ䷻  60 Jié — Limitation
-   somewhere along the coast               17% illuminated                       ☵ water over ☱ lake
-                                           first quarter in 3 days               "freedom requires a
-      \   /     Clear                      next full moon: Dec 24                 frame; choose yours"
-       .-.      +46(44) °F
-    ― (   ) ―   ↙ 4 mph
-       `-’      6 mi
-      /   \     0.0 in
+   · 12:52 AM                           🌒  waxing crescent                ䷼  61 Zhōng Fú — Inner Truth
+   somewhere along the coast            22% illuminated                    ☴ wind over ☱ lake
+                                        first quarter in 3 days            "what you mean is felt;
+      .-.       Smoky haze              next full moon: Dec 24              speak from the center"
+       __)      +50(46) °F
+      (         ↙ 2 mph
+       `-’      5 mi
+        •       0.0 in
 ```
 
 <!-- NOW:END -->
