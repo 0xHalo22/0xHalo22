@@ -3,12 +3,12 @@
 <!-- NOW:START -->
 
 ```
-   · 7:09 PM                            🌒  waxing crescent                ䷼  61 Zhōng Fú — Inner Truth
-   somewhere along the coast            29% illuminated                    ☴ wind over ☱ lake
-                                        first quarter in 2 days            "what you mean is felt;
-      \   /     Clear                   next full moon: Dec 24              speak from the center"
-       .-.      +53(51) °F
-    ― (   ) ―   ↓ 3 mph
+   · 3:24 PM                            🌒  waxing crescent               ䷽  62 Xiǎo Guò — Small Excess
+   somewhere along the coast            38% illuminated                   ☳ thunder over ☶ mountain
+                                        first quarter tomorrow            "be a little more careful
+      \   /     Sunny                   next full moon: Dec 24             than usual today"
+       .-.      +59(57) °F
+    ― (   ) ―   ↖ 3 mph
        `-’      6 mi
       /   \     0.0 in
 ```
