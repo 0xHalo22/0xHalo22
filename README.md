@@ -3,12 +3,12 @@
 <!-- NOW:START -->
 
 ```
-   · 7:44 PM                             🌔  waxing gibbous           ䷿  64 Wèi Jì — Before Completion
-   somewhere along the coast             60% illuminated              ☲ fire over ☵ water
-                                         full moon in 6 days          "you are almost there; do
-   _`/"".-.     Patchy rain nearby       next full moon: Dec 24        not falter at the last
-    ,\_(   ).   +53(50) °F                                             step"
-     /(___(__)  ↗ 6 mph
+   · 12:32 AM                                🌔  waxing gibbous                ䷀  1 Qián — The Creative
+   somewhere along the coast                 63% illuminated                   ☰ heaven over ☰ heaven
+                                             full moon in 6 days               "the dragon flies;
+   _`/"".-.     Light rain shower            next full moon: Dec 24             persistence brings
+    ,\_(   ).   +57(51) °F                                                      reward"
+     /(___(__)  ↗ 13 mph
        ‘ ‘ ‘ ‘  6 mi
       ‘ ‘ ‘ ‘   0.0 in
 ```
