@@ -3,12 +3,12 @@
 <!-- NOW:START -->
 
 ```
-   · 12:28 AM                              🌔  waxing gibbous                  ䷁  2 Kūn — The Receptive
-   somewhere along the coast               72% illuminated                     ☷ earth over ☷ earth
+   · 9:10 AM                               🌔  waxing gibbous                  ䷁  2 Kūn — The Receptive
+   somewhere along the coast               76% illuminated                     ☷ earth over ☷ earth
                                            full moon in 5 days                 "yield, follow, accept
        .-.      Light drizzle              next full moon: Dec 24               what arrives"
-      (   ).    +60(57) °F
-     (___(__)   ↗ 9 mph
+      (   ).    +59(51) °F
+     (___(__)   → 14 mph
       ‘ ‘ ‘ ‘   1 mi
      ‘ ‘ ‘ ‘    0.0 in
 ```
