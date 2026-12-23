@@ -3,14 +3,14 @@
 <!-- NOW:START -->
 
 ```
-   · 8:50 PM                               🌔  waxing gibbous                  ䷄  5 Xū — Waiting
-   somewhere along the coast               98% illuminated                     ☵ water over ☰ heaven
-                                           full moon tomorrow                  "patience now is its own
-     \  /       Partly Cloudy              next full moon: Dec 24               action"
-   _ /"".-.     +55(50) °F
-     \_(   ).   ↓ 9 mph
-     /(___(__)  6 mi
-                0.0 in
+   · 1:23 AM                               🌔  waxing gibbous                   ䷅  6 Sòng — Conflict
+   somewhere along the coast               99% illuminated                      ☰ heaven over ☵ water
+                                           full moon tomorrow                   "step back; meet halfway
+      \   /     Clear                      next full moon: Dec 24                before things harden"
+       .-.      +53(48) °F
+    ― (   ) ―   ↓ 9 mph
+       `-’      6 mi
+      /   \     0.0 in
 ```
 
 <!-- NOW:END -->
