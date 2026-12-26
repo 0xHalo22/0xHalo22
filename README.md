@@ -3,11 +3,11 @@
 <!-- NOW:START -->
 
 ```
-   · 8:32 PM                             🌖  waning gibbous                 ䷇  8 Bǐ — Holding Together
-   somewhere along the coast             97% illuminated                    ☵ water over ☷ earth
-                                         last quarter in 6 days             "stand close to others
-      \   /     Clear                    next new moon: Jan 7                while it still costs
-       .-.      +53(50) °F                                                   nothing"
+   · 1:09 AM                           🌖  waning gibbous               ䷈  9 Xiǎo Chù — Small Restraint
+   somewhere along the coast           96% illuminated                  ☴ wind over ☰ heaven
+                                       last quarter in 6 days           "small steps; gentle
+      \   /     Clear                  next new moon: Jan 7              pressure; do not force
+       .-.      +51(48) °F                                               the hand"
     ― (   ) ―   ← 5 mph
        `-’      6 mi
       /   \     0.0 in
