@@ -3,13 +3,13 @@
 <!-- NOW:START -->
 
 ```
-   · 7:24 PM                           🌖  waning gibbous              ䷈  9 Xiǎo Chù — Small Restraint
-   somewhere along the coast           93% illuminated                 ☴ wind over ☰ heaven
-                                       last quarter in 5 days          "small steps; gentle
-     \  /       Partly Cloudy          next new moon: Jan 7             pressure; do not force
-   _ /"".-.     +53(50) °F                                              the hand"
-     \_(   ).   ↘ 7 mph
-     /(___(__)  6 mi
+   · 12:44 AM                              🌖  waning gibbous                   ䷉  10 Lǚ — Treading
+   somewhere along the coast               91% illuminated                      ☰ heaven over ☱ lake
+                                           last quarter in 5 days               "walk carefully past the
+                Cloudy                     next new moon: Jan 7                  tiger; do not provoke
+       .--.     +53(48) °F                                                       it"
+    .-(    ).   ↓ 10 mph
+   (___.__)__)  6 mi
                 0.0 in
 ```
 
