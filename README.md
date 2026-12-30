@@ -3,14 +3,14 @@
 <!-- NOW:START -->
 
 ```
-   · 9:49 PM                              🌖  waning gibbous                  ䷋  12 Pǐ — Standstill
-   somewhere along the coast              68% illuminated                     ☰ heaven over ☷ earth
-                                          last quarter in 2 days              "the channel is blocked;
-                Cloudy                    next new moon: Jan 7                 wait without resentment"
-       .--.     +53(51) °F
-    .-(    ).   ↘ 2 mph
-   (___.__)__)  6 mi
-                0.0 in
+   · 10:42 AM                               🌖  waning gibbous             ䷌  13 Tóng Rén — Fellowship
+   somewhere along the coast                62% illuminated                ☰ heaven over ☲ fire
+                                            last quarter tomorrow          "find your people; act in
+   _`/"".-.     Patchy rain nearby          next new moon: Jan 7            the open"
+    ,\_(   ).   +53(51) °F
+     /(___(__)  ↘ 3 mph
+       ‘ ‘ ‘ ‘  6 mi
+      ‘ ‘ ‘ ‘   0.0 in
 ```
 
 <!-- NOW:END -->
