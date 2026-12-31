@@ -3,14 +3,14 @@
 <!-- NOW:START -->
 
 ```
-   · 10:51 AM                              🌖  waning gibbous           ䷍  14 Dà Yǒu — Great Possession
-   somewhere along the coast               52% illuminated              ☲ fire over ☰ heaven
-                                           last quarter today           "abundance comes; carry
-   _`/"".-.     Patchy rain nearby         next new moon: Jan 7          it with humility"
-    ,\_(   ).   +51(48) °F
-     /(___(__)  ↘ 8 mph
-       ‘ ‘ ‘ ‘  6 mi
-      ‘ ‘ ‘ ‘   0.0 in
+   · 9:23 PM                            🌘  waning crescent             ䷍  14 Dà Yǒu — Great Possession
+   somewhere along the coast            47% illuminated                 ☲ fire over ☰ heaven
+                                        new moon in 7 days              "abundance comes; carry
+      \   /     Clear                   next new moon: Jan 7             it with humility"
+       .-.      +50(46) °F
+    ― (   ) ―   ↓ 6 mph
+       `-’      6 mi
+      /   \     0.0 in
 ```
 
 <!-- NOW:END -->
