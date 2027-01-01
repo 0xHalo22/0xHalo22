@@ -3,14 +3,14 @@
 <!-- NOW:START -->
 
 ```
-   · 9:23 PM                            🌘  waning crescent             ䷍  14 Dà Yǒu — Great Possession
-   somewhere along the coast            47% illuminated                 ☲ fire over ☰ heaven
-                                        new moon in 7 days              "abundance comes; carry
-      \   /     Clear                   next new moon: Jan 7             it with humility"
-       .-.      +50(46) °F
-    ― (   ) ―   ↓ 6 mph
-       `-’      6 mi
-      /   \     0.0 in
+   · 11:00 AM                               🌘  waning crescent                ䷎  15 Qiān — Modesty
+   somewhere along the coast                41% illuminated                    ☷ earth over ☶ mountain
+                                            new moon in 7 days                 "the high makes itself
+     \  /       Partly Cloudy               next new moon: Jan 7                low; this is durable"
+   _ /"".-.     +51(50) °F
+     \_(   ).   ↘ 4 mph
+     /(___(__)  6 mi
+                0.0 in
 ```
 
 <!-- NOW:END -->
