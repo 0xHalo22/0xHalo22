@@ -3,12 +3,12 @@
 <!-- NOW:START -->
 
 ```
-   · 9:41 PM                                  🌘  waning crescent             ䷎  15 Qiān — Modesty
-   somewhere along the coast                  36% illuminated                 ☷ earth over ☶ mountain
-                                              new moon in 6 days              "the high makes itself
-   _`/"".-.     Patchy rain nearby            next new moon: Jan 7             low; this is durable"
-    ,\_(   ).   +55(50) °F
-     /(___(__)  → 8 mph
+   · 10:19 AM                                  🌘  waning crescent              ䷏  16 Yù — Enthusiasm
+   somewhere along the coast                   31% illuminated                  ☳ thunder over ☷ earth
+                                               new moon in 6 days               "the moment is buoyant;
+   _`/"".-.     Patchy rain nearby             next new moon: Jan 7              ride it but do not lose
+    ,\_(   ).   +57(51) °F                                                       your seat"
+     /(___(__)  → 11 mph
        ‘ ‘ ‘ ‘  6 mi
       ‘ ‘ ‘ ‘   0.0 in
 ```
